@@ -1,0 +1,15 @@
+services:
+    php-cli:
+        build:
+            context: docker/dev/php-cli
+        volumes:
+            -   ./:/app
+        environment:
+            - REDIS_HOST=${REDIS_HOST}
+            - INDEX_NAME=${INDEX_NAME}
+
+    redis:
+        image: redis/redis-stack-server # redis:latest
+        ports:
+            - "6379:6379"
+        restart: always

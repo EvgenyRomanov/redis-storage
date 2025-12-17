@@ -1,0 +1,35 @@
+{
+  "type": "project",
+  "license": "BSD-3-Clause",
+  "config": {
+    "sort-packages": true
+  },
+  "require": {
+    "php": "^8.3",
+    "ethanhann/redisearch-php": "^1.9",
+    "cheprasov/php-redis-client": "^1.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Test\\App\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.90",
+    "phpunit/phpunit": "^12.4",
+    "psalm/plugin-phpunit": "^0.19.5",
+    "slim/psr7": "^1.8",
+    "vimeo/psalm": "^6.13"
+  },
+  "scripts": {
+    "app": "php bin/app.php",
+    "test": "phpunit --colors=always",
+    "php-cs-fixer": "php-cs-fixer --config=.php-cs-fixer.php --allow-risky=yes",
+    "psalm": "psalm --config=psalm.xml"
+  }
+}
