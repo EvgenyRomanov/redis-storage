@@ -6,6 +6,9 @@ require __DIR__ . '/../vendor/autoload.php';
 use App\EventSystem;
 use App\Storage\RedisStorage;
 
+// TODO следует найти другие библиотеки для работы с Redis
+error_reporting(E_ALL ^ E_DEPRECATED);
+
 try {
     /** @var string $host */
     $host = getenv('REDIS_HOST');
